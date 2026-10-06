@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Textwrap</title>
+
+    <style>
+        p {
+            display: flex;
+            max-width: 50ch;
+        }
+
+        p:nth-of-type(1) {
+            text-wrap: balance;
+        }
+
+        p:nth-of-type(2) {
+            text-wrap: pretty;
+        }
+    </style>
+</head>
+<body>
+
+    <p>this is a text that uses text wrap balance. bla bla bla bla bla bla bla.</p>
+    
+    <p>this is a text that uses text wrap pretty. bla bla bla bla bla bla bla bla</p>
+</body>
+</html>
