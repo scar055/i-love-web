@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>random</title>
+
+    <style>
+        .badge {
+            display: inline-block;
+            width: 5em;
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+            background: hsl(random(property-scoped, 0, 360) 50% 50%);
+        }
+
+        .badge.unique {
+            background: hsl(random(0, 360) 50% 50%);
+        }
+
+        @supports not (order: random(1, 2)) {
+            body::before {
+                content: "Your browser doesn't support the random() function.";
+                background-color: wheat;
+                display: block;
+                text-align: center;
+                padding: 1rem 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="badge"></div>
+        <div class="badge unique"></div>
+        <div class="badge unique"></div>
+    </main>
+</body>
+
+</html>
